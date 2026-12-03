@@ -16,12 +16,12 @@ preprint: # Preprint information - REMOVE THIS FIELD IF NOT APPLICABLE!
     state: "published" # published, accepted, submitted
 pub: # Publication information - REMOVE THIS FIELD IF NOT APPLICABLE!
   - name: "International Conference on Robot Intelligence Technology and Applications (RiTA)"
-    doi: # Leave it blank if not applicable
+    doi: 10.1007/978-3-032-23010-2_15 # Leave it blank if not applicable
     vol: # Leave it blank if not applicable
     num: # Leave it blank if not applicable
-    pp: # "380-385" # Leave it blank if not applicable
+    pp: 186-197 # "380-385" # Leave it blank if not applicable
     year: "2025" # Leave it blank if not applicable
-    state: "accepted" # published, accepted, submitted
+    state: "published" # published, accepted, submitted
 pub_date: "2025-12-31" # Date of publication. Change Techrxiv (or other preprint) date to Journal date once published.
 image: "/static/pub/2025-mitigating.png" # Representative image of the paper
 # github: # Leave this blank if not applicable
