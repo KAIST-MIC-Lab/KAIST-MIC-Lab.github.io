@@ -13,7 +13,9 @@ pub: # Publication information - REMOVE THIS FIELD IF NOT APPLICABLE!
   - name: "International Conference on Robot Intelligence Technology and Applications (RiTA)"
     pdf: "/static/pub/2025-constrained-optimization.pdf"
     year: "2025" # Leave it blank if not applicable
-    state: "accepted" # published, accepted, submitted
+    pp: 3-12
+    doi: 10.1007/978-3-032-23010-2_1
+    state: "published" # published, accepted, submitted
 pub_date: "2025-12-16" # Date of publication. Change Techrxiv (or other preprint) date to Journal date once published.
 image: "/static/pub/2025-constrained-optimization.png" # Representative image of the paper
 # github: # Leave this blank if not applicable

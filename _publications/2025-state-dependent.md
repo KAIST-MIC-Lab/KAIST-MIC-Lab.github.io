@@ -16,9 +16,10 @@ preprint:
     state: "published"
 pub:
   - name: "International Conference on Robot Intelligence Technology and Applications (RiTA)"
-    doi: 
+    doi: 10.1007/978-3-032-23010-2_14
     year: "2025"
-    state: "accepted"
+    state: "published"
+    pp: 174-185
 pub_date: "2025-12-31"
 image: "/static/pub/2025-state-dependent.png"
 abstract: "
