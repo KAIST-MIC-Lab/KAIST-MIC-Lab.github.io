@@ -12,13 +12,14 @@ authors:
 domestic_or_international: "International" # or "domestic"
 pub:
   - name: "International Conference on Control, Automation and Systems (ICCAS)"
-    doi: 
+    doi: 10.23919/ICCAS71419.2026.11813818
     year: "2026"
     pub_url: "https://2026.iccas.org"
-    # pp: "1273-1278"
-    state: "accepted"
+    pp: "874-879"
+    state: "published"
     pdf: "/static/pub/2026-constrained-optimization-based-yaw-rate-reference.pdf"
     pres: "/static/pub/2026-constrained-optimization-based-yaw-rate-reference-poster.pdf"
+    bib: "/static/pub/2026-constrained-optimization-based-yaw-rate-reference.bib"
 pub_date: "2026-11-04"
 image: "/static/pub/2026-constrained-optimization-based-yaw-rate-reference.png"
 abstract: "
