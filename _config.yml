@@ -24,6 +24,8 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  - directions/
+  - CLAUDE.md
 
 collections:
         affiliates:

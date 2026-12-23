@@ -21,12 +21,13 @@ email: jangyj@kaist.ac.kr # Enter your academic e-mail address
 # For scholar, go to your Google Scholar profile and copy the last part of the URL.
 # For example, if your Google Scholar profile URL is "https://scholar.google.com/citations?user=gUHuDJ4AAAAJ&hl=en", scholar id is "gUHuDJ4AAAAJ". (FYI this is Myeongseok's ID)
 scholar: # Google Scholar User ID, create if you don't have one
-github: # GitHub ID, create if you don't have one
+github: yejiiniii # GitHub ID, create if you don't have one
 linkedin: yejin-jang-0a2145281 # LinkedIn ID
 cv: # send me if you want to add your CV
-orcid:  #ORCID, create if you don't have one
+orcid: 0009-0003-2964-5312 #ORCID, create if you don't have one
 # For researchgate, go to `Settings/Privacy/Your\ public\ profile` and copy the last part of the URL.
 researchgate: Yejin-Jang # ResearchGate
+iris: 12938325
 # Write your description in markdown format.
 # I leave this as example for you.
 description: "
