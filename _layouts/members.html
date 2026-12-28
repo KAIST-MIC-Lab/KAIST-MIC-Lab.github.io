@@ -15,12 +15,9 @@
         {% assign last_position = page.positions | last %}
 
         <!-- if position is principal investigator or postdoctoral researcher -->
-        {% if last_position.name == "Principal Investigator" or last_position.name == "Postdoctoral Researcher" %}
-          {{page.name}}, Ph.D. <br>
+        {{page.name}}{% if last_position.name == "Principal Investigator" or last_position.name == "Postdoctoral Researcher" %}, Ph.D.{% endif %} <br>
+        {% if page.kr_name %}
           {{ page.kr_name }} <br>
-        {% else %}
-          {{page.name}}
-          / {{ page.kr_name }} <br>
         {% endif %}
           
         <!-- {% if page.pronouns %}
