@@ -1,95 +1,62 @@
-***           Erase From...           ***
-
-* You should name this file as "msRyu" for Myeongseok Ryu and "nMonzen" for Niklas Monzen.
-* When you finalize the post, move this file to "_members" folder.
-* Save picture you use in "static/img/members/original_pics" folder.
-* You can use alternative image for the profile picture.
-  - For example, when you position your mouse on the profile picture, it will show the alternative image.
-
-* Highly recommended to use the same name as the file name for picture,
-  so that you can easily find the picture later.
-  - For alternative image, use the same name as the file name, but add "-alt" at the end.
-* After you save the original image, you can resize it using "crop.py" script.
-  - For example, if you save the original image as "msRyu.jpg", use "$ python crop.py".
-  - This will create "msRyu.jpg" in the "static/img/members" folder.
-
-* You can refer to previous projects for the format in "_members" folder.
-
-Required: title, name, timeline_name, startdate, image, altimage, position, email, description
-
-- This template is made by Myeongseok Ryu on 2025-11-04.
-
-*** here, after you read every directions. ***
 ---
-layout: members # Do not change this
-group: members # Do not change this
-title: Myeongseok Ryu #This is the title of your page. It will be displayed in the navigation bar and on the page itself.
-name: Myeongseok Ryu
-kr_name: 유명석 #Your name in Korean, if applicable
-timeline_name: Myeongseok #If you would like your name to appear differently on the Lab timeline, fill out this line.
-sortdate: [2023-03-01] # for sorting
-positions: # Postdoctoral Researcher, Ph.D. Student, Integrated M.S./Ph.D. Student, Master's Student, Researcher, Visiting Researcher, Intern 
-  - name: "Master's Student" #Enter your position in the lab
-    startdate: [2023-03-01] #Enter your start date
-    enddate: [2025-03-01] #Enter your end date, or leave blank if you are still in the lab
-  - name: "Ph.D. Student" #Enter your position in the lab
-    startdate: [2025-03-01] #Enter your start date
-    enddate: [] #Enter your end date, or leave blank if you are still in the lab
-image: /static/members/msRyu.jpg # Profile picture
-altimage: /static/members/msRyu-alt.jpg # Alternative image; set this same as the "image" name, if not applicable
-subsequent: #Leave this blank until you leave the lab
-pronouns: he/him/his # he/him/his, she/her/hers, they/them/theirs
-email: dding_98@kaist.ac.kr # Enter your academic e-mail address
-# For scholar, go to your Google Scholar profile and copy the last part of the URL.
-# For example, if your Google Scholar profile URL is "https://scholar.google.com/citations?user=gUHuDJ4AAAAJ&hl=en", scholar id is "gUHuDJ4AAAAJ". (FYI this is Myeongseok's ID)
-scholar: gUHuDJ4AAAAJ # Google Scholar User ID, create if you don't have one
-github: DDingR # GitHub ID, create if you don't have one
-linkedin: myeongseok-ryu-21b5b02b1 # LinkedIn ID
-cv: /static/members/msRyu.pdf # send me if you want to add your CV
-orcid: 0009-0004-3279-5765 #ORCID, create if you don't have one
-# For researchgate, go to `Settings/Privacy/Your\ public\ profile` and copy the last part of the URL.
-researchgate: Myeongseok-Ryu # ResearchGate
-# Write your description in markdown format.
-# I leave this as example for you.
+# ===== 새 멤버 등록 템플릿 =====
+# 1. 이 파일을 _members 폴더에 <ID>.md로 복사한 뒤 복사본을 채웁니다. 이 파일 자체는 고치지 않습니다.
+#    ID는 이름 이니셜 + 성입니다. 예: Yejin Jang -> yjJang.md
+#    파일 이름이 _로 시작하면 홈페이지에 나오지 않습니다. 맨 앞에 _를 붙이지 마세요.
+# 2. [필수] 항목은 모두 채우고, [선택] 항목은 해당 없으면 비워 둡니다.
+# 3. 맨 아래 본문의 Education 등을 채우고, 해당 없는 섹션은 지웁니다.
+# #으로 시작하는 설명은 홈페이지에 나오지 않으므로 지우지 않아도 됩니다.
+# 자세한 설명: directions/02-members.md
+
+layout: members # 수정 금지
+group: members # 수정 금지
+
+# ----- 이름 -----
+title: Gildong Hong # [필수] 브라우저 탭 제목. name과 같게 적습니다
+name: Gildong Hong # [필수] 영문 이름. 논문, 프로젝트, 뉴스에 적는 이름과 철자가 같아야 자동으로 연결됩니다
+kr_name: 홍길동 # [선택] 한글 이름
+timeline_name: Gildong # [필수] 연혁 타임라인에 표시할 짧은 이름
+
+# ----- 직위 -----
+sortdate: [2027-03-01] # [필수] 연구실에 들어온 날짜. 멤버 표시 순서를 정합니다
+# name에는 아래 값 중 하나를 철자 그대로 적습니다. 다른 값을 쓰면 멤버 페이지에 나오지 않습니다.
+#   Postdoctoral Researcher / Ph.D. Student / Integrated M.S./Ph.D. Student
+#   Master's Student / Researcher / Undergraduate Intern
+# 직위가 바뀌면 이전 직위의 enddate를 채우고, 바로 아래에 새 직위를 추가합니다.
+positions:
+  - name: "Master's Student" # [필수]
+    startdate: [2027-03-01] # [필수] 시작일
+    enddate: [] # 재직(재학) 중이면 [] 그대로 둡니다
+subsequent: # 비워 둡니다. 연구실을 나갈 때 진로를 적으면 Alumni로 옮겨집니다
+
+# ----- 사진 -----
+# 원본을 static/members/original_pics/<ID>.jpg로 저장하고 static/members/에서 python crop.py를 실행합니다.
+# 사진이 아직 없으면 두 항목을 비워 둡니다. 사진 자리에 "will be added."가 나옵니다.
+image: # [선택] 예: /static/members/yjJang.jpg
+altimage: # [선택] 마우스를 올리면 보이는 사진. 따로 없으면 image와 같은 값을 적습니다
+
+# ----- 연락처와 링크 (주소 전체가 아니라 ID만 적습니다) -----
+pronouns: # [선택] he/him/his, she/her/hers, they/them/theirs
+email: example@kaist.ac.kr # [필수] 홈페이지에 공개됩니다
+scholar: # [선택] Google Scholar 프로필 주소에서 user= 뒤의 값. 예: gUHuDJ4AAAAJ
+github: # [선택] GitHub ID
+linkedin: # [선택] LinkedIn 프로필 주소에서 /in/ 뒤의 값
+orcid: # [선택] 예: 0000-0000-0000-0000
+researchgate: # [선택] ResearchGate 프로필 주소에서 /profile/ 뒤의 값
+iris: # [선택] IRIS 연구자 번호
+website: # [선택] 개인 홈페이지. 이 항목은 https://를 포함한 주소 전체를 적습니다
+cv: # [선택] PDF를 static/members/에 넣고 경로를 적습니다. 예: /static/members/msRyu.pdf
+
+# ----- 소개 글 [필수] -----
+# **굵게**처럼 마크다운을 쓸 수 있습니다. 문단을 나눌 때는 빈 줄을 두 줄 넣습니다.
+# 글 안에 큰따옴표(")를 쓰면 페이지가 깨집니다. 작은따옴표(')를 쓰세요.
 description: "
-**Myeongseok Ryu** received a B.S. degree in Department of Mechanical Engineering from **Incheon National University**, South Korea, in 2023, and a M.S. degree in Department of Mechanical Engineering from **Gwangju Institute of Science and Technology (GIST)**, South Korea, in 2025. 
-He is currently pursuing a Ph.D. degree at the Cho Chun Shik Graduate School of Mobility, **KAIST**, Daejeon, South Korea, and is a member of the MIC Lab.
+**Gildong Hong** received a B.S. degree in Mechanical Engineering from **OO University**, South Korea, in 2027.
+Gildong is currently pursuing an M.S. degree at the Cho Chun Shik Graduate School of Mobility, **KAIST**, Daejeon, South Korea, and is a member of the MIC Lab.
 
 
-His research interests include **neuro-adaptive control**, **contraction theory**, and **online optimization**.
-
-
-Selected research is **Constrained Optimization-Based Neuro-Adaptive Control (CONAC)**.
-
-Related publications include: **[[1]](/publications/2025-imposing/)**, **[[2]](/publications/2025-CONAC-SM/)**, **[[3]](/publications/2025-CONAC-Robot/)**.
+Research interests include **keyword 1**, **keyword 2**, and **keyword 3**.
 "
 ---
 <div class="row">
 <div>
-
-<h3>Education</h3>
-<ul>
-    <li>September 2025 - Present, Ph.D. in CCS Graduate School of Mobility, <b>KAIST</b>, South Korea</li>
-    <li><s>March 2025 - May 2025, Ph.D. in Mechanical Engineering, <b>GIST</b>, South Korea,</s></li> 
-        <ul> 
-            <li>Withdrew for further studies</li>
-        </ul>
-    <li>May 2023 - February 2025, M.S. in Mechanical Engineering, <b>GIST</b>, South Korea</li>
-    <li>May 2017 - February 2023, B.S. in Mechanical Engineering, <b>Incheon National University</b>, South Korea</li>
-</ul>
-
-<h3>Professional Experience</h3>
-<ul>
-    <li>May 2025 - August 2025, Part time Contract Research Scientist, <b>KAIST</b>, South Korea</li>
-</ul>
-
-<h3>Grants and Awards</h3>
-<ul>
-    <li>2025, <b>Best Presentation Paper Award</b>, IEEE International Workshop on Intelligent Systems (IWIS)</li>
-    <li>2025, <b>European Control Association (EUCA) Student Support</b>; 400 EUR</li>
-    <li>2024, <b>Graduate International Research Experience Fellowship (IREF), GIST</b>; 16,000,000 KRW</li>
-    <li>2023, <b>Best Paper Award</b>, Institute of Control, Robotics and Systems (ICROS)</li>
-</ul>
-
-</div>
-</div>

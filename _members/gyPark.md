@@ -9,10 +9,10 @@ sortdate: [2026-07-13] # for sorting
 positions:
   - name: "Postdoctoral Researcher" # Postdoctoral Researcher, Ph.D. Student, M.S. Student, Visiting Researcher, Intern
     startdate: [2026-07-13] #Enter your start date
-    enddate: # [2025-04-01] #Enter your end date, or leave blank if you are still in the lab
+    enddate: [2026-12-17]# [2025-04-01] #Enter your end date, or leave blank if you are still in the lab
 image: /static/members/gyPark.jpg # Profile picture
 altimage: /static/members/gyPark-alt.jpg # Alternative image; set this same as the "image" name, if not applicable
-subsequent: #Leave this blank until you leave the lab
+subsequent: Jeonbuk National University #Leave this blank until you leave the lab
 pronouns: he/him/his # he/him/his, she/her/hers, they/them/theirs
 email: geunyoung.park@kaist.ac.kr # Enter your preferred public e-mail address
 scholar: H3RjqCcAAAAJ # Google Scholar User ID, create if you don't have one
@@ -30,77 +30,3 @@ His research interests include **optimal control**, **predictive energy manageme
 ---
 <div class="row">
 <div>
-
-<h3>Education</h3>
-<ul>
-    <li>September 2022 - September 2026 Ph.D. in CCS Graduate School of Mobility, <b>KAIST</b>, South Korea</li>
-    <li>September 2020 - September 2022, M.S. in Division of Future Vehicle, <b>KAIST</b>, South Korea</li>
-    <li>May 2013 - September 2019, B.S. in Mechanical Engineering, <b>Korea Aerospace University</b>, South Korea</li>
-</ul>
-
-<h3>Professional Experience</h3>
-<ul>
-    <li>August 2019 - August 2020, Hanwha Aerospace Corporation, South Korea</li>
-</ul>
-
-<h3>Key Publications</h3>
-<ul>
-    <li>
-        <i>
-            High-Fidelity Modeling of the Toyota Mirai FCEV Thermal Management System:
-            A Step Toward Real-Vehicle Thermal Behavior
-        </i>,
-        Energy Conversion and Management, 2026
-    </li>
-
-    <li>
-        <i>
-            Physics-informed neural networks for estimating flooding in a three-dimensional proton exchange membrane fuel cell
-        </i>,
-        International Journal of Heat and Mass Transfer, 2026
-    </li>
-
-    <li>
-        <i>
-            Development of a Real-Time Link-Based Predictive Energy Management Strategy
-            for Extending FCEV Lifespan Using an Experiment-Driven Degradation Model
-        </i>,
-        Applied Energy, 2025
-    </li>
-
-    <li>
-        <i>
-            Predictive Control of a Dog-Clutch Transmission via a Transformer-Based
-            Velocity Prediction
-        </i>,
-        IEEE Transactions on Vehicular Technology, 2025
-    </li>
-
-    <li>
-        <i>
-            An Analytical Approach to the Predictive Energy Management of Connected HEVs:
-            What Information Do We Need to Guarantee Global Optimality?
-        </i>,
-        IEEE Transactions on Intelligent Transportation Systems, 2024
-    </li>
-
-    <li>
-        <i>
-            Stack Degradation Protection of FCEVs via Predictive Energy Management
-            Strategy with Segmented Roads
-        </i>,
-        American Control Conference, 2024
-    </li>
-
-    <li>
-        <i>
-            Preview Control of Dog Clutch-Based Electric Vehicle Transmission via
-            Dynamic Programming: Proof of Concept
-        </i>,
-        IEEE Conference on Control Technology and Applications, 2022
-    </li>
-</ul>
-
-
-</div>
-</div>

@@ -13,10 +13,10 @@ positions:
     enddate: [2026-03-01] #Enter your end date, or leave blank if you are still in the lab
   - name: "Researcher" #Enter your position in the lab
     startdate: [2026-03-01] #Enter your start date
-    enddate: [] #Leave this blank until you leave the lab
+    enddate: [2026-12-17] #Leave this blank until you leave the lab
 image: /static/members/jyKim.jpg 
 altimage: /static/members/jyKim-alt.jpg 
-subsequent: #Leave this blank until you leave the lab
+subsequent: Ph.D. Student at KAIST #Leave this blank until you leave the lab
 pronouns: she/her/her
 email: JiyunKim@kaist.ac.kr #Enter your preferred public e-mail address
 scholar:  #Google Scholar User ID, create if you don't have one
