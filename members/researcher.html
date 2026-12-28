@@ -87,21 +87,9 @@ group: members
 
                   {% assign last_position = member.positions | last %}
 
-                  {% if last_position.name == "Principal Investigator" or last_position.name == "Postdoctoral Researcher" %}
-                    <a href="{{ member.url }}" title = "More about {{member.name}} " >{{member.name}}, Ph.D.</a>
-                    <!-- <br> -->
-                      <!-- <i>( -->
-                        {{ member.kr_name }}
-                        <!-- , 박사) -->
-                      <!-- </i> -->
-                    <br>
-                  {% else %}
-                    <a href="{{ member.url }}" title = "More about {{member.name}} " >{{member.name}}</a>
-                    <!-- <br> -->
-                      <!-- <i>( -->
-                        {{ member.kr_name }}
-                      <!-- )</i>  -->
-                    <br>
+                  <a href="{{ member.url }}" title = "More about {{member.name}} " >{{member.name}}{% if last_position.name == "Principal Investigator" or last_position.name == "Postdoctoral Researcher" %}, Ph.D.{% endif %}</a> <br>
+                  {% if member.kr_name %}
+                    {{ member.kr_name }} <br>
                   {% endif %}
                   
                   <!-- {% if member.pronouns %} -->

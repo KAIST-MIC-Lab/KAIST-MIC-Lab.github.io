@@ -89,12 +89,9 @@ group: members
 
                 {% assign last_position = member.positions | last %}
 
-                {% if last_position.name == "Principal Investigator" %}
-                  <a href="{{ member.url }}" title = "More about {{member.name}} " >{{member.name}}, Ph.D.</a> <br>
+                <a href="{{ member.url }}" title = "More about {{member.name}} " >{{member.name}}{% if last_position.name == "Principal Investigator" %}, Ph.D.{% endif %}</a> <br>
+                {% if member.kr_name %}
                   {{ member.kr_name }} <br>
-                {% else %}
-                  <a href="{{ member.url }}" title = "More about {{member.name}} " >{{member.name}}</a>
-                  / {{ member.kr_name }} <br>
                 {% endif %}
                 
                 <!-- {% if member.pronouns %} -->
