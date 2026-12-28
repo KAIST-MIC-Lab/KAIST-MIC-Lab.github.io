@@ -11,11 +11,10 @@
 ## 새 멤버 추가
 
 1. `_templates/_member.md`를 `_members/<ID>.md`로 복사합니다. ID는 이름 이니셜과 성입니다 (Myeongseok Ryu → `msRyu`, Niklas Monzen → `nMonzen`).
-2. 맨 위 안내문을 지웁니다 ([01장](01-templates.md#사용-순서)).
-3. front matter를 채웁니다 (아래 [항목 설명](#항목-설명)).
-4. 사진을 준비합니다 (아래 [사진](#사진)).
-5. 본문(front matter 아래의 HTML)에 Education, Professional Experience, Grants and Awards를 적습니다. 해당 없는 섹션은 지웁니다.
-6. 로컬에서 Current Members 페이지, 개인 페이지, 타임라인을 확인합니다.
+2. front matter를 채웁니다 (아래 [항목 설명](#항목-설명)). `#` 주석은 지우지 않아도 됩니다.
+3. 사진을 준비합니다 (아래 [사진](#사진)).
+4. 본문(front matter 아래의 HTML)에 Education, Professional Experience, Grants and Awards를 적습니다. 해당 없는 섹션은 지웁니다.
+5. 로컬에서 Current Members 페이지, 개인 페이지, 타임라인을 확인합니다.
 
 새 멤버의 `name`이 기존 논문, 프로젝트, 뉴스에 이미 쓰여 있었다면 그 항목들에 프로필 링크가 자동으로 걸립니다.
 
@@ -99,6 +98,8 @@ positions:
 6. 이 사람이 참여자로 들어간 진행 중 프로젝트가 있으면 [03장](03-projects.md#참여자-변경)을 봅니다.
 
 파일은 지우지 않습니다. 지우면 과거 논문과 뉴스의 프로필 링크가 끊어집니다.
+
+본문의 Education, Professional Experience 등도 지우지 않고 그대로 둡니다. Alumni의 개인 페이지에도 계속 표시되는 내용이기 때문입니다.
 
 Alumni 페이지에서는 직위 자리에 `subsequent`의 내용이 표시됩니다. 타임라인에서는 졸업생의 막대가 점무늬로 바뀝니다.
 
