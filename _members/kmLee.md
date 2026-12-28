@@ -10,7 +10,10 @@ sortdate: [2026-10-26] # for sorting
 positions:
   - name: "Undergraduate Intern" #Enter your position in the lab
     startdate: [2026-10-26] #Enter your start date
-    enddate: [] #Enter your end date, or leave blank if you are still in the lab
+    enddate: [2027-02-28] #Enter your end date, or leave blank if you are still in the lab
+  - name: "Master's Student" #Enter your position in the lab
+    startdate: [2027-03-01] #Enter your start date
+    enddate:  #Enter your end date, or leave blank if you are still in the lab
 image: /static/members/kmLee.jpg
 altimage: /static/members/kmLee-alt.jpg
 subsequent: #Leave this blank until you leave the lab

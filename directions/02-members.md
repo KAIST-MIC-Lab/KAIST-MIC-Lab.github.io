@@ -84,9 +84,11 @@ positions:
 
 1. 기존 직위의 `enddate`에 끝난 날짜를 넣습니다.
 2. `positions` 맨 아래에 새 직위를 추가하고 `enddate`는 비워 둡니다.
-3. `description`과 본문의 Education을 고칩니다.
+3. `description`과 본문의 Education을 고칩니다. 직위를 추가하다가 front matter 아래의 본문을 함께 지우지 않도록 주의합니다.
 
 타임라인에서는 직위별로 색이 바뀌어 이어집니다. `sortdate`는 바꾸지 않습니다 (바꾸면 순서가 달라집니다).
+
+새 직위의 `startdate`가 미래여도 배포하면 바로 현재 직위로 표시됩니다. 목록 페이지가 날짜를 보지 않고 `positions`의 마지막 항목을 쓰기 때문입니다. 미리 보이면 안 되는 경우에는 시작일에 맞춰 배포합니다.
 
 ## 졸업/퇴실 처리 (Alumni 전환)
 
