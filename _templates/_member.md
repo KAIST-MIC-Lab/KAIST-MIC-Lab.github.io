@@ -30,8 +30,6 @@ positions:
 subsequent: # 비워 둡니다. 연구실을 나갈 때 진로를 적으면 Alumni로 옮겨집니다
 
 # ----- 사진 -----
-# 원본을 static/members/original_pics/<ID>.jpg로 저장하고 static/members/에서 python crop.py를 실행합니다.
-# 사진이 아직 없으면 두 항목을 비워 둡니다. 사진 자리에 "will be added."가 나옵니다.
 image: # [선택] 예: /static/members/yjJang.jpg
 altimage: # [선택] 마우스를 올리면 보이는 사진. 따로 없으면 image와 같은 값을 적습니다
 
