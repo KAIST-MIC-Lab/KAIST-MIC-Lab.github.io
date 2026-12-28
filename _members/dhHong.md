@@ -29,7 +29,7 @@ iris: 12765248
 iris_id: PUREGOD15
 description: "
 
-**Donghwa Hong** is a **Researcher** at the Cho Chun Shik Graduate School of Mobility, **KAIST**, and a member of the **Mobility Intelligence and Control Laboratory (MIC Lab)**.
+**Donghwa Hong** is currently pursuing the PH.D. degree in the Cho Chun Shik Graduate School of Mobility, **KAIST**, and a member of the **Mobility Intelligence and Control Laboratory (MIC Lab)**.
 
 
 His research focuses on **learning-based identification of uncertain dynamics** and **state and parameter estimation**, with applications to  **vehicle and robotic systems**.
