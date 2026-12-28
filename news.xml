@@ -9,8 +9,8 @@
   <updated>{{ site.time | date_to_xmlschema }}</updated>
   <id>{{site.url}}</id>
   <author>
-    <name>Myeongseok Ryu</name>
-    <email>dding_98@kaist.ac.kr</email>
+    <name>Yejin Jang</name>
+    <email>jangyj@kaist.ac.kr</email>
   </author>
 
   {% for post in site.posts limit:20 %}
