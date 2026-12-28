@@ -35,6 +35,6 @@ description: "
 She is currently pursuing a M.S. degree at the Cho Chun Shik Graduate School of Mobility, **KAIST**, Daejeon, South Korea, and is a member of the MIC Lab.
 
 
-Her research interests include **Vehicle Dynamics control**.
+Her research interests include **Vehicle Dynamics control** and **State Estimation** .
 "
 ---
