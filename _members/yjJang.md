@@ -34,7 +34,7 @@ scholar: # [선택] Google Scholar 프로필 주소에서 user= 뒤의 값. 예:
 github: yejiiniii # [선택] GitHub ID
 linkedin: yejin-jang-0a2145281 # [선택] LinkedIn 프로필 주소에서 /in/ 뒤의 값
 orcid: 0009-0003-2964-5312 # [선택] 예: 0000-0000-0000-0000
-researchgate: Yejin-Jang # [선택] ResearchGate 프로필 주소에서 /profile/ 뒤의 값
+researchgate: # [선택] ResearchGate 프로필 주소에서 /profile/ 뒤의 값
 iris: 12938325 # [선택] IRIS 연구자 번호
 website: # [선택] 개인 홈페이지. 이 항목은 https://를 포함한 주소 전체를 적습니다
 cv: # [선택] PDF를 static/members/에 넣고 경로를 적습니다. 예: /static/members/msRyu.pdf
@@ -50,14 +50,3 @@ She is currently pursuing an M.S. degree at the Cho Chun Shik Graduate School of
 Her research interests include **Vehicle Dynamics control** and **State Estimation**.
 "
 ---
-<div class="row">
-<div>
-
-<h3>Education</h3>
-<ul>
-    <li>September 2026 - Present, M.S. in CCS Graduate School of Mobility, <b>KAIST</b>, South Korea</li>
-    <li>March 2021 - February 2026, B.S. in Mechanical System Engineering, <b>Sookmyung Women's University</b>, South Korea</li>
-</ul>
-
-</div>
-</div>

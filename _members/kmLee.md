@@ -10,10 +10,7 @@ sortdate: [2026-10-26] # for sorting
 positions:
   - name: "Undergraduate Intern" #Enter your position in the lab
     startdate: [2026-10-26] #Enter your start date
-    enddate: [2027-02-28] #Enter your end date, or leave blank if you are still in the lab
-  - name: "Master's Student" #Enter your position in the lab
-    startdate: [2027-03-01] #Enter your start date
-    enddate:  #Enter your end date, or leave blank if you are still in the lab
+    enddate: [] #Enter your end date, or leave blank if you are still in the lab
 image: /static/members/kmLee.jpg
 altimage: /static/members/kmLee-alt.jpg
 subsequent: #Leave this blank until you leave the lab
@@ -37,11 +34,3 @@ His research interests include **vehicle state estimation**, **vehicle motion co
 ---
 <div class="row">
 <div>
-
-<h3>Education</h3>
-<ul>
-    <li>March 2020 - February 2026, B.S. in Mechanical and Automotive Engineering, <b>SeoulTech</b>, South Korea</li>
-</ul>
-
-</div>
-</div>

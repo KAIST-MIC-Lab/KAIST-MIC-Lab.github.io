@@ -63,7 +63,8 @@ Integrated M.S./Ph.D. student <a href="{{site.url}}/members/cePark">**Changeun P
 - 멤버 링크: `{{site.url}}/members/<ID>`
 - 논문 링크: `{{site.url}}/publications/<논문 파일 이름>/`. 학회 발표 글에서는 발표한 논문을 링크합니다. 논문이 아직 등록되지 않았다면 먼저 등록합니다 ([05장](05-publications.md)).
 - 사진 크기는 `width: 60%`처럼 비율로 정합니다.
-- 사진 파일은 올리기 전에 크기를 줄입니다. 원본 그대로(수 MB) 올리면 페이지가 느려지고 저장소가 커집니다.
+- 사진 파일은 올리기 전에 크기를 줄입니다. 원본 그대로(수 MB) 올리면 페이지가 느려지고 저장소가 커집니다. 휴대폰 사진에는 촬영 위치(GPS)가 들어 있을 수 있으므로 함께 지웁니다. ImageMagick이 있으면 `magick 원본.jpg -auto-orient -resize 1600x -strip -quality 85 결과.jpg`로 둘 다 처리됩니다.
+- 사진을 감싸는 `<div>`, `<img>`, `</div>`는 각각 다른 줄에 씁니다. 한 줄에 모두 쓰면 화면에 `</div>`라는 글자가 나오고 배치가 깨집니다. 여러 장을 2열로 놓는 예시는 `_posts/2026-12-22-Jeju-Workshop.md`에 있습니다.
 
 ## 태그
 
