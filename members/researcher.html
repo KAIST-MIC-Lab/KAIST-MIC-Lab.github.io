@@ -30,6 +30,10 @@ group: members
         Warning: {{ member.name }} does not have a position defined. Please check the member's file.
       {% endif %}
     {% endfor %}
+    {% comment %}Hide the Researcher group while it has no members.{% endcomment %}
+    {% if position == "Researcher" and filtered.size == 0 %}
+      {% continue %}
+    {% endif %}
     <li><a href="#{{ position }}">{{ position }}s ({{ filtered.size }})</a></li>
   {% endfor %}
   </ul>
@@ -52,6 +56,10 @@ group: members
     {% endif %}
   {% endfor %}
 
+    {% comment %}Hide the Researcher group while it has no members.{% endcomment %}
+    {% if position == "Researcher" and sorted.size == 0 %}
+      {% continue %}
+    {% endif %}
     <div id = "{{ position }}">
     <h2>{{ position }}s</h2>
     <hr>
@@ -72,7 +80,7 @@ group: members
 
           <!-- The paddingtop and margin-top edits allow anchors to link properly. -->
           <div id = "{{member.name}}" class="row" style="padding-top: 60px; margin-top: -60px;">
-            <div class="col-sm-3">
+            <div class="col-sm-4">
               
         <div style="width: 240px; max-width: 100%; aspect-ratio: 4 / 5;">
           {% if member.image %}
@@ -138,7 +146,7 @@ group: members
                   {% endif %}
 
               </div>
-              <div class="col-sm-9">
+              <div class="col-sm-8">
                   {{member.description | markdownify}}
                 
                   {% if member.cv %}

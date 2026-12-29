@@ -4,7 +4,7 @@ layout: default
 group: members
 ---
 
-<div class="container-fluid" style="max-width: 900px; margin: auto;"> 
+<div class="container-fluid" style="max-width: 850px; margin: auto;"> 
 <h1>MIC Lab Alumni</h1>
 
 {% assign Positions = "Postdoctoral Researcher|Ph.D. Student|Integrated M.S./Ph.D. Student|Master's Student|Undergraduate Intern" | split: "|" %}
@@ -84,7 +84,7 @@ group: members
 
         <!-- The paddingtop and margin-top edits allow anchors to link properly. -->
         <div id = "{{member.name}}" class="row" style="padding-top: 60px; margin-top: -60px;">
-          <div class="col-sm-3">
+          <div class="col-sm-4">
                 <img class="img-fluid" src="{{member.image}}" {% if member.altimage %} onmouseover="this.src='{{member.altimage}}';" onmouseout="this.src='{{member.image}}';" {% endif %} alt="{{member.name}}"; width="365"; height="365"><br>
 
                 {% assign last_position = member.positions | last %}
@@ -140,7 +140,7 @@ group: members
                 {% endif %} -->
 
             </div>
-            <div class="col-sm-9">
+            <div class="col-sm-8">
                 {{member.description | markdownify}}
               
                 {% if member.cv %}

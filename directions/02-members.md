@@ -59,7 +59,7 @@ positions:
 | `Ph.D. Student` | 표시 | 표시 |
 | `Integrated M.S./Ph.D. Student` | 표시 | 표시 |
 | `Master's Student` | 표시 | 표시 |
-| `Researcher` | 표시 | 바로 앞 직위의 그룹에 표시 |
+| `Researcher` | 표시 (해당 멤버가 없으면 제목과 Quick Links 항목까지 숨김) | 바로 앞 직위의 그룹에 표시 |
 | `Undergraduate Intern` | 표시 | 표시 |
 
 - 새 직위 종류(예: `Visiting Researcher`)가 필요하면 `members/researcher.html`과 `members/alumni.html`의 `Positions` 목록, `_includes/member_diagram.html`의 색 지정과 범례에 추가해야 합니다.

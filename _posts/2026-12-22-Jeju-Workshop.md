@@ -14,6 +14,7 @@ related_members:
 layout: post
 group: news
 tags: life talk
+img: /static/posts/2026-12-22-jeju1.jpg
 ---
 <div class="container-fluid">
 
@@ -25,6 +26,21 @@ On the first day, a seminar on **Technology Trends and Prospects in Mobility Ele
 - Prof. **Yonghun Kim**: Introduction to Motor Control Technologies for Electric Vehicles and Mobility
 - Prof. **Wooyong Kim**: State Estimation of Lithium Iron Phosphate Batteries Using Voltage Hysteresis Information
 - **Hyoseo Choi** (Ph.D. Student): Motor Dynamometer Testing and Validation Cases at the EV-LAB
+
+<div class="row">
+<div class="col-md-6 mb-3">
+<img class="img-fluid" src="/static/posts/2026-12-22-jeju1.jpg" alt="Participants listening to a seminar talk at Route330 in Jeju">
+</div>
+<div class="col-md-6 mb-3">
+<img class="img-fluid" src="/static/posts/2026-12-22-jeju2.jpg" alt="Seminar talk on power electronics technology trends for distributed energy">
+</div>
+<div class="col-md-6 mb-3">
+<img class="img-fluid" src="/static/posts/2026-12-22-jeju3.jpg" alt="Seminar talk explaining why the motor flux map is hard to obtain">
+</div>
+<div class="col-md-6 mb-3">
+<img class="img-fluid" src="/static/posts/2026-12-22-jeju4.jpg" alt="Hyoseo Choi presenting motor dynamometer testing at the EV-LAB">
+</div>
+</div>
 
 The program also included a tour of the EV Lab, and we continued our conversations over dinner.
 

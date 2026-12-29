@@ -58,3 +58,22 @@ Research interests include **keyword 1**, **keyword 2**, and **keyword 3**.
 ---
 <div class="row">
 <div>
+
+<h3>Education</h3>
+<ul>
+    <li>March 2027 - Present, M.S. in CCS Graduate School of Mobility, <b>KAIST</b>, South Korea</li>
+    <li>March 2023 - February 2027, B.S. in Mechanical Engineering, <b>OO University</b>, South Korea</li>
+</ul>
+
+<h3>Professional Experience</h3>
+<ul>
+    <li>July 2026 - August 2026, Undergraduate Intern, <b>KAIST</b>, South Korea</li>
+</ul>
+
+<h3>Grants and Awards</h3>
+<ul>
+    <li>2026, <b>Award Name</b>, Organization</li>
+</ul>
+
+</div>
+</div>
