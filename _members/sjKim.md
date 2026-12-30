@@ -26,7 +26,7 @@ altimage: /static/members/sjKim-alt.jpg # [선택] 마우스를 올리면 보이
 
 # ----- 연락처와 링크 (주소 전체가 아니라 ID만 적습니다) -----
 pronouns: she/her/hers # [선택] he/him/his, she/her/hers, they/them/theirs
-email: 2371077@ewhain.net # [필수] 홈페이지에 공개됩니다
+email: sjkim26999@gmail.com # [필수] 홈페이지에 공개됩니다
 scholar: # [선택] Google Scholar 프로필 주소에서 user= 뒤의 값. 예: gUHuDJ4AAAAJ
 github: lrvjeong # [선택] GitHub ID
 linkedin: "%EA%B9%80%EC%84%B8%EC%A0%95-%E2%80%8E-a03193354" # [선택] LinkedIn 프로필 주소에서 /in/ 뒤의 값
